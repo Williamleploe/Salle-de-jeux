@@ -19,6 +19,8 @@ Tout tient dans un seul fichier `index.html` : **HTML, CSS et JavaScript pur, sa
 - Records sauvegardés pour chaque jeu (`localStorage`) et compteur de parties jouées
 - Une adresse par jeu (`#serpent`, `#morpion`…) pour partager un lien direct
 - Sons générés à la volée avec la **Web Audio API**, et un bouton pour couper le son
+- Effets visuels faits main : particules, traînées lumineuses, tremblement d'écran, cartes qui se retournent en 3D, confettis quand tu bats un record
+- Serpent animé en continu entre les cases (interpolation), console dessinée en CSS avec un écran façon rétro
 - Interface responsive : ordinateur, tablette et téléphone, avec contrôles tactiles
 - Accessible au clavier : focus visible, Échap pour revenir à l'accueil, animations réduites si le système le demande
 
